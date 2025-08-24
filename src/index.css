@@ -1,0 +1,93 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+.nav-bar{
+  display: flex;
+  justify-content: space-between;
+  background-color: #270858;
+  padding: 10px;
+  color: white;
+}
+.logo{
+  font-weight: bolder;
+  width:20% ;
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  font-size: 1.5rem;
+}
+
+
+.cart{
+  width: 20%;
+  text-align: center;
+  text-decoration: none;
+  color: white;
+}
+
+
+.search-ba{
+  width: 60%;
+  
+}
+.search-ba input{
+  width: 55%;
+  
+}
+  .search-ba input{
+  padding: 10px;
+  font-weight: bold;
+}
+
+
+/* Nav bar wrapper for filters *//* Nav bar wrapper for filters */
+.nav-bar-wraper {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap; /* Allow wrapping */
+  padding: 20px;
+  background-color: #4b1b78;
+  color: white;
+  font-weight: bold;
+}
+
+/* Each individual item */
+.items {
+  flex: 2; /* Each item takes up equal space */
+  max-width: 60%; /* Limit the width of each item to 20% on larger screens */
+  text-align: center;
+  padding: 10px 0;
+}
+
+/* Responsive styles for small screens */
+@media (max-width: 768px) {
+  .items {
+    width: 99%; /* 30% width to fit 3 items in a row on small screens */
+  }
+}
+
+
+.img{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.img img{
+  width: 350px;
+  height: 350px;
+}
+
+.con{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap:4rem
+}
